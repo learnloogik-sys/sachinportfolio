@@ -1,0 +1,1123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Sachin Kumar | Software Development & Research Portfolio</title>
+
+  <meta name="description" content="Portfolio of Sachin Kumar, showcasing software development, research, IT support and technical projects." />
+
+  <!-- ================= GOOGLE FONTS ================= -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- ================= FONT AWESOME ================= -->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- ================= AOS ================= -->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css">
+
+  <!-- ================= STYLESHEETS ================= -->
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+  <!-- =========================================================
+       1. LOADER
+  ========================================================== -->
+
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-bars">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <p class="loader-text">
+        compiling<span class="loader-dots">...</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Cursor Glow -->
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- =========================================================
+       2. NAVBAR
+  ========================================================== -->
+
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+
+      <a href="#home" class="logo">
+        SK<span class="logo-dot">.</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+
+        <a href="#home" class="nav-link active-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#qualifications" class="nav-link">Qualifications</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+
+      </nav>
+
+      <div class="navbar-actions">
+
+        <a href="resume\Sachin.pdf" download class="btn btn-outline btn-small">
+          <i class="fa-solid fa-download"></i> Resume
+        </a>
+
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       3. HERO SECTION
+  ========================================================== -->
+
+  <section class="hero" id="home">
+
+    <div class="hero-bg">
+
+      <div class="grid-overlay"></div>
+      <div class="blob blob-blue"></div>
+      <div class="blob blob-cyan"></div>
+
+      <svg class="chart-line" viewBox="0 0 600 200" preserveAspectRatio="none">
+        <path id="chartPath" d="M0,150 C100,120 150,180 250,100 C350,20 400,140 500,60 C550,20 580,90 600,60" />
+      </svg>
+
+      <!-- Floating Tech Icons -->
+
+      <i class="fa-brands fa-html5 float-icon icon-1"></i>
+      <i class="fa-brands fa-css3-alt float-icon icon-2"></i>
+      <i class="fa-brands fa-js float-icon icon-3"></i>
+      <i class="fa-brands fa-python float-icon icon-4"></i>
+      <i class="fa-solid fa-chart-line float-icon icon-5"></i>
+      <i class="fa-solid fa-database float-icon icon-6"></i>
+
+    </div>
+
+    <div class="container hero-inner">
+
+      <div class="hero-text" data-aos="fade-right">
+
+        <p class="eyebrow">
+          <span class="dot-live"></span>
+          Software Development & Research
+        </p>
+
+        <h1 class="hero-heading">
+          Hi, I'm <span class="gradient-text">Sachin Kumar</span>
+        </h1>
+
+        <h2 class="hero-typing">
+          I build
+          <span id="typedText" class="typed-text"></span>
+          <span class="cursor-blink">|</span>
+        </h2>
+
+        <p class="hero-desc">
+
+          Computer Science graduate with experience in
+          <strong>software development, research and IT support</strong>.
+
+          My work includes REST APIs, full-stack applications,
+          artificial intelligence research and data visualization.
+
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="#contact" class="btn btn-primary">
+            <span>Hire Me</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a href="resume\Sachin.pdf" download class="btn btn-outline">
+            <i class="fa-solid fa-download"></i>
+            Download Resume
+          </a>
+
+        </div>
+      </div>
+
+      <div class="hero-image" data-aos="fade-left">
+
+        <div class="hero-photo-ring">
+
+          <!-- Replace with your actual profile photo -->
+
+          <img
+            src="images\Screenshot 2026-12-27 222325.png"
+            alt="Sachin Kumar profile photo"
+            class="hero-photo">
+
+        </div>
+
+        <div class="floating-card card-1">
+
+          <i class="fa-solid fa-chalkboard-user"></i>
+
+          <div>
+            <strong>3</strong>
+            <span>Experience Roles</span>
+          </div>
+
+        </div>
+
+        <div class="floating-card card-2">
+
+          <i class="fa-solid fa-users"></i>
+
+          <div>
+            <strong>2</strong>
+            <span>Featured Projects</span>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span></span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+
+  </section>
+
+  <!-- =========================================================
+       4. ABOUT SECTION
+  ========================================================== -->
+
+  <section class="section" id="about">
+
+    <div class="container">
+
+      <p class="section-eyebrow" data-aos="fade-up">
+        About Me
+      </p>
+
+      <h2 class="section-title" data-aos="fade-up">
+        The person behind the code
+      </h2>
+
+      <div class="about-grid">
+
+        <div class="about-text" data-aos="fade-right">
+
+          <p>
+            I am <strong>Sachin Kumar</strong>, a Computer Science
+            graduate with a minor in Business from
+            <strong>Southwestern University</strong>.
+          </p>
+
+          <p>
+            My research experience includes building REST APIs,
+            developing full-stack web applications and visualizing
+            GitHub collaboration data using Python, Flask,
+            React and PostgreSQL.
+          </p>
+
+          <p>
+            My professional background also includes IT support,
+            artificial intelligence research, Java game development
+            and software engineering projects.
+          </p>
+
+        </div>
+
+        <div class="about-stats" data-aos="fade-left">
+
+          <div class="stat-card">
+
+            <i class="fa-solid fa-diagram-project"></i>
+            <h3 class="counter" data-target="2">0</h3>
+            <span>Featured Projects</span>
+
+          </div>
+
+          <div class="stat-card">
+
+            <i class="fa-solid fa-briefcase"></i>
+            <h3 class="counter" data-target="3">0</h3>
+            <span>Experience Roles</span>
+
+          </div>
+
+          <div class="stat-card">
+
+            <i class="fa-solid fa-face-smile"></i>
+            <h3 class="counter" data-target="200">0</h3>
+            <span>Campus Printers Supported</span>
+
+          </div>
+
+          <div class="stat-card">
+
+            <i class="fa-solid fa-certificate"></i>
+            <h3 class="counter" data-target="2">0</h3>
+            <span>Degrees</span>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =========================================================
+       5. QUALIFICATION SECTION
+  ========================================================== -->
+
+  <section class="section section-alt" id="qualifications">
+
+    <div class="container">
+
+      <p class="section-eyebrow" data-aos="fade-up">
+        Qualifications
+      </p>
+
+      <h2 class="section-title" data-aos="fade-up">
+        Education
+      </h2>
+
+      <div class="timeline">
+
+        <!-- Education 1 -->
+
+        <div class="timeline-item" data-aos="fade-up">
+
+          <div class="timeline-dot">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+
+          <div class="timeline-content">
+
+            <span class="timeline-year">
+              Aug 2018 – May 2021
+            </span>
+
+            <h3>
+              Bachelor of Arts in Computer Science
+            </h3>
+
+            <p>
+              Minor in Business — Southwestern University,
+              Georgetown, TX.
+            </p>
+
+          </div>
+        </div>
+
+        <!-- Education 2 -->
+
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+
+          <div class="timeline-dot">
+            <i class="fa-solid fa-certificate"></i>
+          </div>
+
+          <div class="timeline-content">
+
+            <span class="timeline-year">
+              Aug 2014 – May 2018
+            </span>
+
+            <h3>Associate’s in Liberal Arts</h3>
+
+            <p>
+              Blinn College — Bryan, TX.
+            </p>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =========================================================
+       6. EXPERIENCE SECTION
+  ========================================================== -->
+
+  <section class="section" id="experience">
+
+    <div class="container">
+
+      <p class="section-eyebrow" data-aos="fade-up">
+        Experience
+      </p>
+
+      <h2 class="section-title" data-aos="fade-up">
+        Where I've worked
+      </h2>
+
+      <!-- Experience 1 -->
+
+      <div class="experience-card glass" data-aos="zoom-in">
+
+        <div class="experience-card-icon">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+
+        <div class="experience-card-body">
+
+          <div class="experience-card-top">
+
+            <div>
+
+              <h3>Undergraduate Research Assistant</h3>
+
+              <p class="experience-company">
+                Texas A&M University — College Station, TX
+              </p>
+
+            </div>
+
+            <span class="experience-duration">
+              June 2020 – Present
+            </span>
+
+          </div>
+
+          <ul class="experience-list">
+
+            <li>
+              Developed a REST API using FastAPI and PostgreSQL
+              to store data from learning management systems.
+            </li>
+
+            <li>
+              Developed a full-stack web application using Flask,
+              React, PostgreSQL and Docker to analyze GitHub data.
+            </li>
+
+            <li>
+              Explored ways to visualize GitHub collaboration
+              in a classroom setting.
+            </li>
+
+          </ul>
+
+        </div>
+      </div>
+
+      <!-- Experience 2 -->
+
+      <div class="experience-card glass" data-aos="zoom-in">
+
+        <div class="experience-card-icon">
+          <i class="fa-solid fa-computer"></i>
+        </div>
+
+        <div class="experience-card-body">
+
+          <div class="experience-card-top">
+
+            <div>
+
+              <h3>Information Technology Support Specialist</h3>
+
+              <p class="experience-company">
+                Southwestern University — Georgetown, TX
+              </p>
+
+            </div>
+
+            <span class="experience-duration">
+              Sep 2018 – Present
+            </span>
+
+          </div>
+
+          <ul class="experience-list">
+
+            <li>
+              Communicated with managers to set up campus computers.
+            </li>
+
+            <li>
+              Assessed and troubleshot computer problems
+              reported by students, faculty and staff.
+            </li>
+
+            <li>
+              Maintained computers, classroom equipment
+              and 200 printers across campus.
+            </li>
+
+          </ul>
+
+        </div>
+      </div>
+
+      <!-- Experience 3 -->
+
+      <div class="experience-card glass" data-aos="zoom-in">
+
+        <div class="experience-card-icon">
+          <i class="fa-solid fa-brain"></i>
+        </div>
+
+        <div class="experience-card-body">
+
+          <div class="experience-card-top">
+
+            <div>
+
+              <h3>Artificial Intelligence Research Assistant</h3>
+
+              <p class="experience-company">
+                Southwestern University — Georgetown, TX
+              </p>
+
+            </div>
+
+            <span class="experience-duration">
+              May 2019 – July 2019
+            </span>
+
+          </div>
+
+          <ul class="experience-list">
+
+            <li>
+              Explored methods to generate video game dungeons
+              inspired by The Legend of Zelda.
+            </li>
+
+            <li>
+              Developed a game in Java to test generated dungeons.
+            </li>
+
+            <li>
+              Contributed 50K+ lines of code to an established
+              codebase using Git.
+            </li>
+
+            <li>
+              Conducted a human subject study to evaluate
+              video game dungeon generation techniques.
+            </li>
+
+            <li>
+              Wrote an eight-page research paper and delivered
+              multiple presentations on campus.
+            </li>
+
+            <li>
+              Presented virtually at the World Conference
+              on Computational Intelligence.
+            </li>
+
+          </ul>
+
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================================================
+       7. PROJECTS SECTION
+  ========================================================== -->
+
+  <section class="section section-alt" id="projects">
+
+    <div class="container">
+
+      <p class="section-eyebrow" data-aos="fade-up">
+        Projects
+      </p>
+
+      <h2 class="section-title" data-aos="fade-up">
+        Things I've built
+      </h2>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+
+        <div class="project-card" data-aos="fade-up">
+
+          <div class="project-image">
+
+            <img
+              src="https://placehold.co/500x300/0d1420/38bdf8?text=Gitlytics"
+              alt="Gitlytics project placeholder">
+
+            <div class="project-overlay">
+
+              <a href="#" class="icon-btn" aria-label="View code on GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+
+              <a href="#" class="icon-btn" aria-label="View live demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+
+            </div>
+
+          </div>
+
+          <div class="project-body">
+
+            <h3>Gitlytics</h3>
+
+            <p>
+              A full-stack web application built with Flask
+              and React to analyze GitHub repository data
+              and visualize collaboration. Implemented GitHub
+              OAuth and used Celery and Redis for asynchronous tasks.
+            </p>
+
+            <div class="tech-tags">
+
+              <span>Python</span>
+              <span>Flask</span>
+              <span>React</span>
+              <span>PostgreSQL</span>
+              <span>Docker</span>
+              <span>Redis</span>
+              <span>Celery</span>
+
+            </div>
+
+            <div class="project-links">
+
+              <a href="#" class="btn btn-small btn-outline">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+
+              <a href="#" class="btn btn-small btn-primary">
+                Live Demo
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="150">
+
+          <div class="project-image">
+
+            <img
+              src="https://placehold.co/500x300/0d1420/22d3ee?text=Simple+Paintball"
+              alt="Simple Paintball project placeholder">
+
+            <div class="project-overlay">
+
+              <a href="#" class="icon-btn" aria-label="View code on GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+
+              <a href="#" class="icon-btn" aria-label="View live demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+
+            </div>
+
+          </div>
+
+          <div class="project-body">
+
+            <h3>Simple Paintball</h3>
+
+            <p>
+              A Minecraft server plugin developed using Java
+              and the Spigot API. Achieved 2K+ downloads
+              and an average 4.5/5-star review.
+              Implemented continuous delivery using TravisCI
+              and collaborated with server administrators.
+            </p>
+
+            <div class="tech-tags">
+
+              <span>Java</span>
+              <span>Spigot API</span>
+              <span>Maven</span>
+              <span>TravisCI</span>
+              <span>Git</span>
+
+            </div>
+
+            <div class="project-links">
+
+              <a href="#" class="btn btn-small btn-outline">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+
+              <a href="#" class="btn btn-small btn-primary">
+                Live Demo
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =========================================================
+       8. SKILLS SECTION
+  ========================================================== -->
+
+  <section class="section" id="skills">
+
+    <div class="container">
+
+      <p class="section-eyebrow" data-aos="fade-up">
+        Skills
+      </p>
+
+      <h2 class="section-title" data-aos="fade-up">
+        My toolkit
+      </h2>
+
+      <!-- Bars indicate listed skills, not measured proficiency -->
+
+      <div class="skills-grid">
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="0">
+
+          <div class="skill-top">
+            <i class="fa-brands fa-html5"></i>
+            <span>HTML</span>
+            <b>Listed</b>
+          </div>
+
+          <div class="skill-bar">
+            <div class="skill-fill" data-percent="100"></div>
+          </div>
+
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="50">
+
+          <div class="skill-top">
+            <i class="fa-brands fa-css3-alt"></i>
+            <span>CSS</span>
+            <b>Listed</b>
+          </div>
+
+          <div class="skill-bar">
+            <div class="skill-fill" data-percent="100"></div>
+          </div>
+
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+
+          <div class="skill-top">
+            <i class="fa-brands fa-js"></i>
+            <span>JavaScript</span>
+            <b>Listed</b>
+          </div>
+
+          <div class="skill-bar">
+            <div class="skill-fill" data-percent="100"></div>
+          </div>
+
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="150">
+
+          <div class="skill-top">
+            <i class="fa-brands fa-python"></i>
+            <span>Python</span>
+            <b>Listed</b>
+          </div>
+
+          <div class="skill-bar">
+            <div class="skill-fill" data-percent="100"></div>
+          </div>
+
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+
+          <div class="skill-top">
+            <i class="fa-solid fa-database"></i>
+            <span>SQL / PostgreSQL</span>
+            <b>Listed</b>
+          </div>
+
+          <div class="skill-bar">
+            <div class="skill-fill" data-percent="100"></div>
+          </div>
+
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="250">
+
+          <div class="skill-top">
+            <i class="fa-brands fa-java"></i>
+            <span>Java</span>
+            <b>Listed</b>
+          </div>
+
+          <div class="skill-bar">
+            <div class="skill-fill" data-percent="100"></div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =========================================================
+       9. RESUME SECTION
+  ========================================================== -->
+
+  <section class="section section-alt" id="resume">
+
+    <div class="container">
+
+      <div class="resume-card glass" data-aos="zoom-in">
+
+        <i class="fa-solid fa-file-lines resume-icon"></i>
+
+        <h2>Want the full picture?</h2>
+
+        <p>
+          Download my complete resume as a PDF —
+          education, professional experience, technical skills
+          and projects in one place.
+        </p>
+
+        <a href="resume/resume.pdf" download class="btn btn-primary">
+
+          <i class="fa-solid fa-download"></i>
+          Download Resume
+
+        </a>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =========================================================
+       10. CONTACT SECTION
+  ========================================================== -->
+
+  <section class="section" id="contact">
+
+    <div class="container">
+
+      <p class="section-eyebrow" data-aos="fade-up">
+        Contact
+      </p>
+
+      <h2 class="section-title" data-aos="fade-up">
+        Let's build something
+      </h2>
+
+      <div class="contact-grid">
+
+        <div class="contact-info" data-aos="fade-right">
+
+          <!-- Email -->
+
+          <div class="contact-info-item">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <div>
+              <span>Email</span>
+              <p>jake@su.edu</p>
+            </div>
+
+          </div>
+
+          <!-- Phone -->
+
+          <div class="contact-info-item">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <div>
+              <span>Phone</span>
+              <p>123-456-7890</p>
+            </div>
+
+          </div>
+
+          <!-- Location -->
+
+          <div class="contact-info-item">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <div>
+              <span>Location</span>
+              <p>Location not specified</p>
+            </div>
+
+          </div>
+
+          <div class="map-placeholder">
+
+            <i class="fa-solid fa-map-location-dot"></i>
+
+            <span>
+              Google Map Placeholder
+            </span>
+
+          </div>
+
+        </div>
+
+        <!-- Contact Form -->
+
+        <form class="contact-form glass" id="contactForm" data-aos="fade-left" novalidate>
+
+          <div class="form-group">
+
+            <input type="text" id="nameInput" required placeholder=" ">
+
+            <label for="nameInput">Your Name</label>
+
+            <span class="error-msg">
+              Please enter your name
+            </span>
+
+          </div>
+
+          <div class="form-group">
+
+            <input type="email" id="emailInput" required placeholder=" ">
+
+            <label for="emailInput">Your Email</label>
+
+            <span class="error-msg">
+              Please enter a valid email
+            </span>
+
+          </div>
+
+          <div class="form-group">
+
+            <input type="tel" id="phoneInput" placeholder=" ">
+
+            <label for="phoneInput">Phone (optional)</label>
+
+          </div>
+
+          <div class="form-group">
+
+            <textarea id="messageInput" rows="4" required placeholder=" "></textarea>
+
+            <label for="messageInput">Your Message</label>
+
+            <span class="error-msg">
+              Please enter a message
+            </span>
+
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">
+
+            <span>Send Message</span>
+
+            <i class="fa-solid fa-paper-plane"></i>
+
+          </button>
+
+          <div class="form-success" id="formSuccess">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <p>
+              Message sent! (This is a demo — no email is actually sent.)
+            </p>
+
+          </div>
+
+        </form>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =========================================================
+       11. SOCIAL MEDIA SECTION
+  ========================================================== -->
+
+  <section class="social-section">
+
+    <div class="container">
+
+      <p class="section-eyebrow center" data-aos="fade-up">
+        Find me online
+      </p>
+
+      <div class="social-icons" data-aos="fade-up">
+
+        <a href="https://github.com/jake" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://linkedin.com/in/jake" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="#" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#" aria-label="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+
+        <a href="#" aria-label="WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =========================================================
+       12. FLOATING WHATSAPP BUTTON
+  ========================================================== -->
+
+  <a href="#" class="whatsapp-float" aria-label="Chat on WhatsApp">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+  </a>
+
+  <!-- =========================================================
+       13. AI ASSISTANT FLOATING BUTTON
+  ========================================================== -->
+
+  <div class="ai-assistant" id="aiAssistant">
+
+    <div class="ai-popup" id="aiPopup">
+      Need help? 👋
+    </div>
+
+    <button class="ai-btn" id="aiBtn" aria-label="Open AI assistant">
+
+      <i class="fa-solid fa-robot"></i>
+
+    </button>
+
+  </div>
+
+  <!-- =========================================================
+       14. FOOTER
+  ========================================================== -->
+
+  <footer class="footer">
+
+    <div class="container footer-inner">
+
+      <a href="#home" class="logo">
+        SK<span class="logo-dot">.</span>
+      </a>
+
+      <nav class="footer-links">
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+
+      </nav>
+
+      <div class="social-icons small">
+
+        <a href="https://github.com/jake" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://linkedin.com/in/jake" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="#" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+    <p class="footer-copy">
+
+      &copy; <span id="year"></span>
+      Sachin Kumar. All rights reserved.
+
+    </p>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+
+      <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+  </footer>
+
+  <!-- ================= AOS SCRIPT ================= -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+
+  <!-- ================= ORIGINAL JAVASCRIPT ================= -->
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
